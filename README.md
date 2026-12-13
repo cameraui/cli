@@ -39,4 +39,4 @@ camera.ui marks a plugin installed this way as Local and looks for no updates fo
 
 ---
 
-_Part of camera.ui, the local-first camera and NVR platform._
+_Part of [camera.ui](https://cameraui.com), the local-first camera and NVR platform._

@@ -1,6 +1,6 @@
 {
   "@camera.ui/sdk": "^1.5.6",
   "@types/node": "^26.6.12",
-  "rimraf": "^6.1.4",
+  "rimraf": "^6.1.5",
   "typescript": "5.9.3"
 }

@@ -51,3 +51,10 @@ jobs:
         run: |
           npm install -g npm@11.18.0
           npm publish --provenance --access public
+
+      - name: Post to Discord
+        continue-on-error: true
+        env:
+          DISCORD_WEBHOOKS: ${{ secrets.DISCORD_WEBHOOKS }}
+          REPO_IS_PUBLIC: "true"
+        run: node .github/scripts/discord-release.mjs developer "Plugin CLI" "${GITHUB_REF_NAME#v}" https://www.npmjs.com/package/@camera.ui/cli

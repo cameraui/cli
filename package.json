@@ -20,7 +20,7 @@
     "update": "updates -M npm,pypi,go,cargo,docker -u && npm run update:templates"
   },
   "dependencies": {
-    "@camera.ui/sdk": "~1.5.8",
+    "@camera.ui/sdk": "~1.5.9",
     "@clack/prompts": "^1.9.0",
     "adm-zip": "^0.6.1",
     "commander": "^15.1.0",
@@ -29,7 +29,7 @@
     "picocolors": "^1.1.1",
     "semver": "^7.8.6",
     "socket.io-client": "^4.8.4",
-    "tar": "^8.1.10",
+    "tar": "^8.1.12",
     "ts-import": "^5.0.0-beta.1"
   },
   "devDependencies": {
@@ -38,13 +38,13 @@
     "@types/fs-extra": "^11.0.4",
     "@types/node": "26.6.12",
     "@types/semver": "^7.8.0",
-    "@typescript-eslint/parser": "^8.76.0",
+    "@typescript-eslint/parser": "^8.77.0",
     "eslint": "9.39.2",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "prettier": "^3.10.3",
     "rimraf": "^6.1.6",
     "typescript": "5.9.3",
-    "typescript-eslint": "^8.76.0",
+    "typescript-eslint": "^8.77.0",
     "updates": "^20.1.0",
     "vitest": "^5.1.2"
   },

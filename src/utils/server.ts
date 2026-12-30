@@ -52,7 +52,7 @@ export function normalizeServerUrl(input: string): string {
 export function describeServerError(error: unknown): string {
   if (error instanceof ServerError) {
     if (error.statusCode === 401) return 'The server did not accept the token, log in again with "cui login".';
-    if (error.statusCode === 403) return 'The token belongs to a user without admin rights. Installing plugins needs an admin.';
+    if (error.statusCode === 403) return 'The token may not install plugins. Use one of an admin, or one with the right to write plugins.';
     if (error.statusCode === 404) return 'This camera.ui cannot install plugins from a file yet, update it first.';
   }
   if (isUntrustedCertificate(error)) return 'The server uses a certificate this computer does not trust. Confirm it with "cui login", or pass --insecure.';
